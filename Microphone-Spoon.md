@@ -3,7 +3,7 @@ The Microphone Spoon controls the default Microphone mute state.
 
 ## Usage
 
-1. Install the Hammerspoon https://www.hammerspoon.org/ if you haven't.
+1. Install the [Hammerspoon](https://www.hammerspoon.org/) and open it if you haven't.
 2. Download the [Microphone.spoon.zip](https://github.com/xcv58/Hammerspoon-xcv58/raw/master/hammerspoon/Spoons/Microphone.spoon.zip) and unzip it.
 3. Double click the `Microphone.spoon` and Hammerspoon will automatically install it for you in `~/.hammerspoon/Spoons/`
 4. Add this `hs.loadSpoon("Microphone"):bindHotKeys()` into your configurable file, usually in `~/.hammerspoon/init.lua`.
